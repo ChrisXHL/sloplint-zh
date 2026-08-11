@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Synthetic rule eval
+        run: python eval/run_eval.py
+      - name: CLI smoke test
+        run: python -m sloplint_zh examples/ai-flavored.md --fail-on high --format json > /tmp/report.json || test $? -eq 1
+      - name: Public citation placeholder gate
+        shell: bash
+        run: |
+          marker=$'\uE200cite'
+          ! grep -R -n --exclude-dir=.git "$marker" .

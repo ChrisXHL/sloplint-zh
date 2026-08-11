@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sloplint-zh"
+version = "0.1.0"
+description = "A transparent Chinese AI-slop linter and portable agent skill"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "ChrisXHL" }]
+keywords = ["chinese", "writing", "linter", "agent-skill", "ai-slop"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Chinese (Simplified)",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = []
+
+[project.scripts]
+sloplint-zh = "sloplint_zh.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ChrisXHL/sloplint-zh"
+Issues = "https://github.com/ChrisXHL/sloplint-zh/issues"
+
+[tool.setuptools.packages.find]
+include = ["sloplint_zh*"]

@@ -1,0 +1,20 @@
+{"id":"empty-era-opening","source":"synthetic","text":"在当今数字化时代下，企业面临新的沟通问题。","expected_rule_ids":["empty-era-opening"]}
+{"id":"meta-outline","source":"synthetic","text":"本文将从成本、周期和风险三个方面展开分析。","expected_rule_ids":["meta-outline"]}
+{"id":"significance","source":"synthetic","text":"这次更新具有深远意义，开启了行业新篇章。","expected_rule_ids":["significance-inflation"]}
+{"id":"vague-source","source":"synthetic","text":"专家普遍认为，这种方法能够提高效率。","expected_rule_ids":["vague-attribution"]}
+{"id":"empowerment","source":"synthetic","text":"新平台将赋能团队创新，助力业务转型。","expected_rule_ids":["abstract-empowerment"]}
+{"id":"binary-contrast","source":"synthetic","text":"它不仅仅是一个工具，更是一次工作方式的革命。","expected_rule_ids":["binary-contrast"]}
+{"id":"canned-transition","source":"synthetic","text":"值得一提的是，新版本支持离线导出。","expected_rule_ids":["canned-transition"]}
+{"id":"canned-ending","source":"synthetic","text":"综上所述，这套方案值得推广。展望未来，我们将继续努力。","expected_rule_ids":["canned-ending"]}
+{"id":"rhetorical-answer","source":"synthetic","text":"为什么现在必须调整？答案是市场已经变了。","expected_rule_ids":["rhetorical-answer"]}
+{"id":"connector-scaffold","source":"synthetic","text":"首先，核对订单。其次，联系仓库。最后，回复客户。","expected_rule_ids":["connector-scaffold"]}
+{"id":"abstract-repeat","source":"synthetic","text":"优化流程可以优化体验，优化协作还会优化成本。","expected_rule_ids":["abstract-word-repetition"]}
+{"id":"bold-density","source":"synthetic","text":"**用户**需要**结果**，团队关注**成本**、**周期**、**风险**、**质量**、**证据**和**边界**。","expected_rule_ids":["boldface-density"]}
+{"id":"combined-high","source":"synthetic","text":"在当今人工智能时代下，数据显示，这是一项里程碑式进展。","expected_rule_ids":["empty-era-opening","vague-attribution","significance-inflation"]}
+{"id":"factual-update","source":"synthetic","text":"8 月 11 日，团队修复了登录超时，并新增 6 个回归测试。","expected_rule_ids":[],"forbidden_rule_ids":["vague-attribution","significance-inflation"]}
+{"id":"named-source","source":"synthetic","text":"项目测试日志显示，20 个样本全部通过；日志随版本 0.1.0 一起发布。","expected_rule_ids":[],"forbidden_rule_ids":["vague-attribution"]}
+{"id":"limited-plan","source":"synthetic","text":"我们计划先邀请 10 位编辑试用，再决定是否增加浏览器插件。","expected_rule_ids":[],"forbidden_rule_ids":["significance-inflation"]}
+{"id":"plain-instruction","source":"synthetic","text":"打开设置，关闭自动保存，然后重新导入文件。","expected_rule_ids":[],"forbidden_rule_ids":["connector-scaffold"]}
+{"id":"necessary-contrast","source":"synthetic","text":"接口不但返回状态码，而且返回错误字段。","expected_rule_ids":[],"forbidden_rule_ids":["binary-contrast"]}
+{"id":"evidence-boundary","source":"synthetic","text":"这 20 条是合成样本，只验证规则实现，不代表真实用户效果。","expected_rule_ids":[],"forbidden_rule_ids":["vague-attribution"]}
+{"id":"responsible-use","source":"synthetic","text":"工具只提示可编辑片段，不判断作者身份，也不保证绕过任何检测器。","expected_rule_ids":[],"forbidden_rule_ids":["significance-inflation"]}
